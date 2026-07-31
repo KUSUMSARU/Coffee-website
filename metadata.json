@@ -1,0 +1,6 @@
+{
+  "name": "Brew Haven",
+  "description": "Specialty Himalayan coffee roastery full-stack web app with Express backend in Kalikanagar, Butwal (Nepal) featuring organic Gulmi & Ilam coffee menu, embedded Butwal map, eSewa/FonePay/Khalti online checkout, coffee process, guest reviews, and newsletter subscription.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
